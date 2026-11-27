@@ -7,7 +7,7 @@ Projekt zrealizowany w ramach pracy inżynierskiej na Uniwersytecie Rzeszowskim.
 ## Wykorzystane technologie
 - **Backend:** Node.js z frameworkiem Express.js
 - **Frontend:** biblioteka React
-- **Baza danych:** np. MySQL
+- **Baza danych:** MySQL
 - **Narzędzia:** Docker
 
 ## Przykładowy zrzut ekranu
