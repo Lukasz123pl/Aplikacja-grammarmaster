@@ -5,8 +5,8 @@
 Projekt zrealizowany w ramach pracy inżynierskiej na Uniwersytecie Rzeszowskim. Celem aplikacji jest wsparcie użytkowników w nauce zasad gramatyki języka angielskiego poprzez połączenie materiałów teoretycznych z interaktywnymi testami i systemem weryfikacji postępów. Dokładny opis aplikacji znajduje się w pliku "prezentacja aplikacji.docx".
 
 ## Wykorzystane technologie
-- **Backend:** Node.js z frameworkiem Express.js
 - **Frontend:** biblioteka React
+- **Backend:** Node.js z frameworkiem Express.js
 - **Baza danych:** MySQL
 - **Narzędzia:** Docker
 
